@@ -3,7 +3,7 @@
     <fileDesc>
       <titleStmt>
         <title>De Ecclesiastica Hierarchia, Caput sextum</title>
-        <author ref="#Dionysius">Pseudo-Dionysius</author>
+        <author>Petrus Hispanus</author>
         <editor/>
         <respStmt>
           <name>Marco Toste</name>
@@ -25,7 +25,7 @@
       </editionStmt>
       <publicationStmt>
         <authority>
-          <ref target="http://petrushispanus.eu/project1">Project Petrus Hispanus Works</ref>
+          <ref target="http://petrushispanus.eu/project1">Project Petrus Hispanus Works</ref> 
         </authority>
         <availability status="free">
           <p>Public Domain</p>
@@ -37,8 +37,7 @@
           <witness/>
         </listWit>
         <listBibl>
-          <bibl xml:id="Alonso1957">Printed edition: Pedro Hispano, Exposição sobre os livros do
-            Beato Dionísio Areopagita, ed. Manuel Alonso Alonso, Lisboa 1957</bibl>
+          <bibl xml:id="Alonso1957">Printed edition: Pedro Hispano, Exposição sobre os livros do Beato Dionísio Areopagita, ed. Manuel Alonso Alonso, Lisboa 1957</bibl>
         </listBibl>
       </sourceDesc>
     </fileDesc>
@@ -62,127 +61,51 @@
       <div xml:id="starts-on"> </div>
     </front>
     <body>
-      <div xml:id="pdeh-c6">
-        <head xml:id="pdeh-c1-Hd1e101">De Ecclesiastica Hierarchia, Caput sextum</head>
-        <p xml:id="pdeh-c6-d1e129">
-          Isti sunt quidem Ierarchie ordines et partitiones et virtutes ipsorum et operationes et
-          perfectiones. Trinitatem autem eorum ordinum qui ab ipsis perficiuntur, consequenter
-          convenit enarrare. Dicimus igitur quod ordines qui mundantur quidem, sunt a sanctis
-          operationibus et cogitationibus segregate multitudines. Quarum iam memoriam fecimus.
-          Huiusmodi quidem, sicut adhuc a ministris per eductiva eloquia ad vivificam
-          abrenuntiationem et formate et conposite; illius autem, sicut adhuc ad sanctam vitam a qua
-          recessit, revolute, per bonorum eloquiorum conversivam doctrinam; alterius autem sicut
-          adhuc a contrariis tumultibus timide et perturbate et ab eloquiorum virtutem facientium
-          conversiva doctrina confirmate; alius autem sicut qui adhuc ad sanctas operationes ex
-          peioribus traducitur; alius vero sicut traducte quidem nundum castissime conversibile in
-          divinioribus habitibus et inconmotis habentis. Ipsi enim sunt ordines qui purgantur a
-          ministrorum eductione et mundativa virtute. Istos ministri sanctis ipsorum virtutibus
-          perficiunt ad hoc ut, perfecte mundati ipsi ad illuminativam manifestissimarum
-          sanctificationum et contemplationem et conmunionem transducantur. Medius autem ordo est
-          contemplativas et quorumdam sacrorum proportionaliter in munditia omni conmunicativus, qui
-          sacerdotibus ad illuminandum ipsum est attributus. Etenim est, ut arbitror, manifestum
-          quod mundatus ab omni inmunda macula at castissimam habens proprie mentis inmobilem
-          collocationem ad contemplativum habitum et virtutem sanctifice traducitur. Et conmunicat
-          secundum ipsum divinissimis signis in contemplationibus ipsorum et conmunionibus universa
-          sancta letitia adimpletus et ad divinum scientie ipsorum amorem sursumactivis virtutibus
-          proportionaliter elevatus. Hunc ergo dico sancti populi ordinem, sicut per omnem qui
-          venit, mundationem, et dignus est habitus sancta clarissimarum perfectionum inspectione,
-          ut est fas dicere, et conmunione.
+      <div xml:id="pheh-c6">
+        <head xml:id="pheh-c6-Hd1e101">De Ecclesiastica Hierarchia, Caput sextum</head>
+
+        <p xml:id="pheh-c6-d1e104">Titulus huius capituli est de ordinibus qui perficiuntur. Sicut enim gradus sunt materialis ascensionis ita sunt gradus spiritalis perfectionis. Perfectionis passive, dico, non active secundum intelligentiam beati Dionysii in hoc loco. Que quidem passiva perfectio ab ipso dividitur in tres gradus, videlicet primum, medium et ultimum. Primus est eorum qui a pravis operibus et cogitationibus separantur. Et illorum qui ministris informantibus inducuntur ad mundi et mundanorum abrenuntiationem et ad sanctam conversationem et ad imperturbabilem mentis collocationem. Et illorum qui licet sancta conversatione sint prediti, tamen nundum sunt in contemplatione celestium confirmati. Medius est iustorum, qui ab omni macula mundatus et contemplatione dignus habitus omni est sancta letitia adimpletus. Ultimus vero est monachorum ordo excellentissimus qui divino servitio totaliter occupatus et spiritali scientia illuminatus ad singularem Dei conformitatem vel deiformitatem totus et totaliter est translatus.
         </p>
-        <p xml:id="pdeh-c6-d1e132">
-          Eorum autem qui perficiuntur, universorum altior ordo est monachorum sanctus ornatus,
-          omni quidem mundatione emundatus per totalem virtutem et perfectivam propriarum
-          operationum castitatem. Omnis autem sancte operationis, quam est fas illi contemplari, in
-          intellectuali contemplatione et conmunione factus ierarcharum perfectivis virtutibus
-          traditus, et divinis ipsorum illuminationibus et ierarchicis traditionibus edoctus,
-          inspectans sanctarum perfectionum que ad ipsum pertinent, sanctificationes et a sancta
-          ipsorum scientia proportionaliter ad perfectissimam perfectionem sursumactus. Unde divini
-          duces nostri nominationibus sanctis ipsos dignati sunt, alii quidem famulos, alii autem
-          monachos nominantes ex Dei puro servitio et familiari et indivisibili et singulari vita ut
-          uniente ipsos indivisibilium sanctis convolutionibus ad deiformem unitatem et amabilem Deo
-          perfectionem. Propter quod et perfectivam ipsis donans gratiam sancta legislatio quadam
-          ipsos dignata est perficere sanctificativa invocatione non ierarchica, (Ista enim fit in
-          solis sacerdotalibus ordinibus) sed sanctificativa a sanctis sacerdotibus, secundo a
-          ierarchico perfectionis principatu sanctificantur.
+
+        <!-- text of dionysius being commented on: Isti sunt quidem Ierarchie ordines et partitiones et virtutes ipsorum et operationes et perfectiones. Trinitatem autem eorum ordinum qui ab ipsis perficiuntur, consequenter convenit enarrare. Dicimus igitur quod ordines qui mundantur quidem, sunt a sanctis operationibus et cogitationibus segregate multitudines. Quarum iam memoriam fecimus. Huiusmodi quidem, sicut adhuc a ministris per eductiva eloquia ad vivificam abrenuntiationem et formate et conposite; illius autem, sicut adhuc ad sanctam vitam a qua recessit, revolute, per bonorum eloquiorum conversivam doctrinam; alterius autem sicut adhuc a contrariis tumultibus timide et perturbate et ab eloquiorum virtutem facientium conversiva doctrina confirmate; alius autem sicut qui adhuc ad sanctas operationes ex peioribus traducitur; alius vero sicut traducte quidem nundum castissime conversibile in divinioribus habitibus et inconmotis habentis. Ipsi enim sunt ordines qui purgantur a ministrorum eductione et mundativa virtute. Istos ministri sanctis ipsorum virtutibus perficiunt ad hoc ut, perfecte mundati ipsi ad illuminativam manifestissimarum sanctificationum et contemplationem et conmunionem transducantur. Medius autem ordo est contemplativas et quorumdam sacrorum proportionaliter in munditia omni conmunicativus, qui sacerdotibus ad illuminandum ipsum est attributus. Etenim est, ut arbitror, manifestum quod mundatus ab omni inmunda macula at castissimam habens proprie mentis inmobilem collocationem ad contemplativum habitum et virtutem sanctifice traducitur. Et conmunicat secundum ipsum divinissimis signis in contemplationibus ipsorum et conmunionibus universa sancta letitia adimpletus et ad divinum scientie ipsorum amorem sursumactivis virtutibus proportionaliter elevatus. Hunc ergo dico sancti populi ordinem, sicut per omnem qui venit, mundationem, et dignus est habitus sancta clarissimarum perfectionum inspectione, ut est fas dicere, et conmunione.
+ -->
+
+        <p xml:id="pheh-c6-d1e109">Isti sunt quidem, etc. usque ad illud: Eorum autem, etc. talis est sensus: Superius diximus de tribus ordinibus perficientium et de partitionibus et virtutibus et operationibus et perfectionibus ipsorum. Nunc autem explicandi sunt tres eorum qui perficiuntur. Ordines autem eorum qui mundantur sunt multitudines separate a sanctis tam operationibus quam cogitationibus. Quorum alii informantur a ministris ad vivificam abrenuntiationem per testimonia scripture eductiva a peccato. Alii autem tanquam per doctrinam scripturarum conversivam revocati ad sanctam conversationem a qua peccando recesserunt. Alii ut a contrariorum temptationum tumultibus timide perturbati et a confortativis scripturis confirmati. Alii sicut qui a pravis operibus ad bona opera transducuntur. Alii quidem in bona conversatione constituti necdum tamen castissima mente in divinioribus virtutibus et scientiis firmiter roborati. Isti quidem ordines purgantur ministerio dyaconorum eductivo et mundativo. Et istos perficiunt dyaconi ministerio suo ad hoc ut perfecte mundati ydonei fiant ad illuminativam contemplationem et conmunionem sacerdotalium sanctificationum. Medius autem ordo est contemplativus et conmunicativus quorumdam sacramentorum secundum suam proportionem, que attribuuntur sacerdotibus tanquam superioribus ut ab illis illuminentur. Qui enim est mundatus ab omni macula et habet castam et inmobilem sue mentis collocationem, ad habitum contemplativum et virtutem sanctificatur. Et iuxta suam proportionem conmunicat divinis signis per contemplationem et conmunionem omni spirituali letitia adimpletus; et elevatus est ad divinum amorem scientia ipsorum per virtutes sursumactivas. Habet autem ordinem contemplativum, idest populum fidelem laicum baptizatum qui admittitur ad inspectionem et conmunionem sanctarum perfectionum excluso primo ordine predicto.
         </p>
-        <p xml:id="pdeh-c6-d1e135">
-          Sacerdos quidem stat ante divinum altare monachicam invocationem decantans. Hic autem
-          qui perficitur post sacerdotem stat, non ambo pedes inclinans, non unum pedem, non super
-          caput habens a Deo tradita eloquia; tantum adstans sacerdoti decantanti misticam
-          invocationem super ipsum. Perficiens autem eum sacerdos ad eum qui perficitur, veniens,
-          interrogat prius ipsum, si omnibus abrenuntiabit divisibilibus non tantum vitiis sed et
-          fantasiis. Post, perfectissimam ei vitam narrat, testificans quod oportet super mediam
-          ipsam consurgere. Hec autem omnia eo qui perficitur, attente confesso, cruciformi figura
-          signans ipsum sacerdos detondet, trinam divine beatitudinis invocans personam. Et veste
-          omni exuens, alia induit et cum aliis sanctis viris quotcumque adsunt, osculans ipsum,
-          conmunicatorem perficit thearchicorum misteriorum. Nullum pedem inclinare nec super caput
-          habere a Deo tradita eloquia, adstare autem sacerdoti invocationem decantanti, monstrat
-          monachicum ordinem non esse adductivum aliorum, sed in seipso stantem in singulari et
-          sancta statione, sacerdotalibus ordinibus obsequentem, et ab ipsis sicut sequacem ad
-          divinam sanctorum que sunt secundum eum, scientiam facile fide sursumactum. Abrenuntiatio
-          autem divisibilibus non mode vitiis sed etiam fantasiis, significat perfectissimam
-          monachorum philosophiam, in scientia viventium preceptorum ordinatam.
+
+        <!-- Eorum autem qui perficiuntur, universorum altior ordo est monachorum sanctus ornatus, omni quidem mundatione emundatus per totalem virtutem et perfectivam propriarum operationum castitatem. Omnis autem sancte operationis, quam est fas illi contemplari, in intellectuali contemplatione et conmunione factus ierarcharum perfectivis virtutibus traditus, et divinis ipsorum illuminationibus et ierarchicis traditionibus edoctus, inspectans sanctarum perfectionum que ad ipsum pertinent, sanctificationes et a sancta ipsorum scientia proportionaliter ad perfectissimam perfectionem sursumactus. Unde divini duces nostri nominationibus sanctis ipsos dignati sunt, alii quidem famulos, alii autem monachos nominantes ex Dei puro servitio et familiari et indivisibili et singulari vita ut uniente ipsos indivisibilium sanctis convolutionibus ad deiformem unitatem et amabilem Deo perfectionem. Propter quod et perfectivam ipsis donans gratiam sancta legislatio quadam ipsos dignata est perficere sanctificativa invocatione non ierarchica, (Ista enim fit in solis sacerdotalibus ordinibus) sed sanctificativa a sanctis sacerdotibus, secundo a ierarchico perfectionis principatu sanctificantur.
+ -->
+
+        <p xml:id="pheh-c6-d1e115">Eorum autem, etc. usque ad illud: Sacerdos quidem, etc. talis est sensus: Summus autem ordo inter eos qui perficiuntur et non perficiunt, est ordo monachorum generali virtute et conversatione perfecta castitate mundatus et admittitur ad contemplationem intellectualem et conmunionem sibi conpetentem cuiuslibet sancte operationis et episcoporum perfectivis virtutibus adicitur, et divinis illuminationibus et episcopalibus doctrinis edocetur inspicere sanctificationes, quibus perficitur ab ipsa scientia ad summam perfectionem sursumactus. Unde aliqui apostolorum vocaverunt eos famulos propter purum et assiduum Dei famulatum, alii vocaverunt eos monachos a monade, idest unitate propter ipsorum viam indivisibilem et singularem, que unit eos intelligibilium contemplatione et tractatu ad conformitatem divine simplicitatis, et perfectionem Deo amabilem. Propter quod ecclesiastica constitutio attribuit eis perfectivam scientiam. Qui sacerdotali non episcopali invocatione benedicuntur et sacerdotum ministerio a Deo qui est princeps Ierarchie sanctificantur. Soli enim gradus perficientium ab episcopis consecrantur.  
         </p>
-        <p xml:id="pdeh-c6-d1e138">
-          Est enim, sicut dixi, non medii ordinis eorum qui perficiuntur sed omnibus altioris;
-          propter quod et multa factorum incondempnabiliter a medio ordine, prohibentur modo omni
-          singularibus monachis, sicut ad unum debentibus ipsis uniri, et ad sanctam unitatem
-          congregari, et ad sacerdotalem vitam, sicut fas est, reformari, sicut cognatum eius in
-          multis habentem, et magis ipsi quam reliqui ordines eorum qui perficiuntur,
-          appropinquantem. Signatio autem cruciformis figure, sicut iam a nobis dictum est, monstrat
-          ab omnibus simul carnalibus appetitibus vacationem. Detonsio autem capillorum significat
-          mundam, et non formabilem vitam, non superconpositis figuris informe mentis appositive
-          decorantem, sed ipsam in se ipsa non humanis pulchritudinibus, sed singularibus et
-          solitariis ad deiformissimum sursumactum. Prioris vero vestis abiectio et alterius
-          assumptio a media sancta vita ad perfectiorem transmutationem significat, quemadmodum in
-          sancta Dei generatione vestis mutatio monstrabat vite mundate ad contemplativum et
-          illuminativum habitum sursumactionem. Si autem et nunc sacerdos et quotquot assunt sancti,
-          perfectum osculantur, sanctam deiformium intellige conmunionem, amicabiliter in letitia
-          divina condelectatorum sibi invicem.
+
+        <!-- text of Dionysius: Sacerdos quidem stat ante divinum altare monachicam invocationem decantans. Hic autem qui perficitur post sacerdotem stat, non ambo pedes inclinans, non unum pedem, non super caput habens a Deo tradita eloquia; tantum adstans sacerdoti decantanti misticam invocationem super ipsum. Perficiens autem eum sacerdos ad eum qui perficitur, veniens, interrogat prius ipsum, si omnibus abrenuntiabit divisibilibus non tantum vitiis sed et fantasiis. Post, perfectissimam ei vitam narrat, testificans quod oportet super mediam ipsam consurgere. Hec autem omnia eo qui perficitur, attente confesso, cruciformi figura signans ipsum sacerdos detondet, trinam divine beatitudinis invocans personam. Et veste omni exuens, alia induit et cum aliis sanctis viris quotcumque adsunt, osculans ipsum, conmunicatorem perficit thearchicorum misteriorum. Nullum pedem inclinare nec super caput habere a Deo tradita eloquia, adstare autem sacerdoti invocationem decantanti, monstrat monachicum ordinem non esse adductivum aliorum, sed in seipso stantem in singulari et sancta statione, sacerdotalibus ordinibus obsequentem, et ab ipsis sicut sequacem ad divinam sanctorum que sunt secundum eum, scientiam facile fide sursumactum. Abrenuntiatio autem divisibilibus non mode vitiis sed etiam fantasiis, significat perfectissimam monachorum philosophiam, in scientia viventium preceptorum ordinatam. -->
+
+        <p xml:id="pheh-c6-d1e120">Sacerdos quidem, etc. usque ad illud: Est enim sicut, etc. talis est sensus: Sacerdos quidem stat ante altare cum cantu Deum invocans pro monachorum benedictione. Monachus autem qui benedicitur, retro sacerdotem stat erectus, idest nullum genu flectens, nec super caput habet evangelia. Sacerdos autem monachum benedicens interrogat eum, si vult renuntiare omnibus secularibus conversationibus et fantasiis. Postea enarrat ei que sit perfectiva conversatio monachorum testificans quod operteat eum perfectius vivere quam ordinem medium, idest fidelis populi. Hec autem eo qui perficitur, attente confesso, sacerdos eum signans in forma crucis detondet ipsum cum invocatione sancte trinitatis. Et veste pristina exuens, induit alia. Et cum omnibus fidelibus ipsum osculans, facit conmunicare eucharistie. Quod autem monachus nullum genu flectit nec habet evangelia super caput, significat quod non est officii sui alios adducere et curam animarum gerere, sed sui esse sollicitum et singulariter ad superna erigi. Quod autem adstat sacerdoti, significat quod debet sacerdotibus subesse et obedire eis et eis prompte credendo ab ipsis ad divinam scientiam sibi conpetentem sursumagi. Quod vero abrenuntiat secularibus conversationibus et fantasiis, significat perfectam monachorum sapientiam ordinatam in scientia preceptorum vitalium.
         </p>
-        <p xml:id="pdeh-c6-d1e142">
-          In fine autem omnium sacerdos ad thearchicam conmunionem vocat perfectum, significans
-          sancte quod perfectus, si vere ad monachicam et singularem pervenit actionem, non
-          contemptativus solum erit sanctorum que sunt secundum ipsum, nec secundum medium ordinem
-          ad conmunionem veniet sanctissimorum signorum sed cum divina cognitione sanctorum quibus
-          participavit, alio modo quam sanctus populus, veniet ad sumendam thearchicam conmunionem.
-          Propter quod et ierarchicis ordinibus in perfectivis ipsorum sanctificationibus in fine
-          sanctissimarum sanctificationum sanctissime eucharistie conmunio traditur a perficiente
-          ipsos ierarcha. Non solum quod thearchicorum misteriorum assumptio uniuscuiusque
-          ierarchice participationis est capitulum sed et quoniam et in ipso conmunicabili et
-          divinissimo dono omnes sancti singuli per se iuxta proportionem suam participant ad
-          propriam ipsorum deificationis sursumactionem et perfectionem.
+
+        <!-- Est enim, sicut dixi, non medii ordinis eorum qui perficiuntur sed omnibus altioris; propter quod et multa factorum incondempnabiliter a medio ordine, prohibentur modo omni singularibus monachis, sicut ad unum debentibus ipsis uniri, et ad sanctam unitatem congregari, et ad sacerdotalem vitam, sicut fas est, reformari, sicut cognatum eius in multis habentem, et magis ipsi quam reliqui ordines eorum qui perficiuntur, appropinquantem. Signatio autem cruciformis figure, sicut iam a nobis dictum est, monstrat ab omnibus simul carnalibus appetitibus vacationem. Detonsio autem capillorum significat mundam, et non formabilem vitam, non superconpositis figuris informe mentis appositive decorantem, sed ipsam in se ipsa non humanis pulchritudinibus, sed singularibus et solitariis ad deiformissimum sursumactum. Prioris vero vestis abiectio et alterius assumptio a media sancta vita ad perfectiorem transmutationem significat, quemadmodum in sancta Dei generatione vestis mutatio monstrabat vite mundate ad contemplativum et illuminativum habitum sursumactionem. Si autem et nunc sacerdos et quotquot assunt sancti, perfectum osculantur, sanctam deiformium intellige conmunionem, amicabiliter in letitia divina condelectatorum sibi invicem.
+ -->
+
+        <p xml:id="pheh-c6-d1e125">Est enim, etc. usque ad illud: In fine autem, etc. talis est sensus: Monachus est altissimi ordinis eorum qui perficiuntur et non perficiunt. Unde multa ei prohibentur que inpune fieri possunt a populo fideli, ut sunt nuptie et militie et similia, eo quod monachi debeant uniri et ad sanctam unitatem congregari et conversationi sacerdotali iuxta suam proportionem conformari tanquam plura habentes sacerdotibus vicina et cognata. Et pre ceteris ordinibus qui perficiuntur nec perficiunt, magis sacerdotibus appropinquat. Signatio autem cruciformis significat abstinentiam ab omnibus carnalibus appetitibus, ut supra dictum est. Detonsio vero capillorum, que substantiam capitis denudat, significat mundam non fictam conversationem nec mentis simplicitatem exteriori conpositione ficte ornantem sed ipsam mentem in sui puritate ad Dei conformitatem sursumactam, non per apparentiam exteriorem sed per singularem virtutem interiorem. Mutatio vero vestis significat mutationem eius de medio ordine ad tertium qui est medio perfectior, sicut ipsa vestis mutatio in baptismo significat sursumactionem vite purgatioris. Quod autem sacerdos et fideles qui assunt, osculantur monachum qui perficitur, significat conmunionem fidelium qui conformantur Deo, et in ipso et in se invicem cum amore et letitia spirituali condelectantur.
         </p>
-        <p xml:id="pdeh-c6-d1e145">
-          Igitur collectum est a nobis, quod sancte quidem perfectiones sunt mundatio et
-          illuminatio et perfectio. Ministri autem, mundativus ordo; sacerdotes vero, illuminativus;
-          perfectivus autem, deiformes ierarche. Ordo autem qui mundatur, est qui non est particeps
-          sancte inspectionis et conmunionis sicut qui adhuc mundatur. Contemplativus autem ordo est
-          sanctus populus, perfectivus autem ordo est singularium monachorum. Ita enim nostra
-          ierarchia a Deo traditis ordinibus sancte disposita sanctis et celestibus ierarchiis
-          conformis est ad Dei inmitationem et deiformes ipsorum, ut in hominibus, salvans
-          caracteres.
+
+        <!-- dionysius text: In fine autem omnium sacerdos ad thearchicam conmunionem vocat perfectum, significans sancte quod perfectus, si vere ad monachicam et singularem pervenit actionem, non contemptativus solum erit sanctorum que sunt secundum ipsum, nec secundum medium ordinem ad conmunionem veniet sanctissimorum signorum sed cum divina cognitione sanctorum quibus participavit, alio modo quam sanctus populus, veniet ad sumendam thearchicam conmunionem. Propter quod et ierarchicis ordinibus in perfectivis ipsorum sanctificationibus in fine sanctissimarum sanctificationum sanctissime eucharistie conmunio traditur a perficiente ipsos ierarcha. Non solum quod thearchicorum misteriorum assumptio uniuscuiusque ierarchice participationis est capitulum sed et quoniam et in ipso conmunicabili et divinissimo dono omnes sancti singuli per se iuxta proportionem suam participant ad propriam ipsorum deificationis sursumactionem et perfectionem.
+
+ -->
+
+        <p xml:id="pheh-c6-d1e131">In fine autem, etc. usque ad illud: Igitur collectum, etc. talis est sensus: Quod tandem monachus conmunicat, significat quod, si vere tenuerit monacham conversationem, non solum erit contemplativus sanctorum sicut populus neque secundum modum ordinis medii conmunicabit sacramentis sed secundum spiritualem intelligentiam et cognitionem divinam sacramentorum, quibus participat, perfectius quam fidelis populus participet, cognitionem. Unde etiam ierarchis vel sacerdotibus, quando perficiuntur, in fine datur sacra conmunio eucharistie ab episcopo qui eos consecrat. Et hoc ideo non solum quia eucharistie assumptio consummatio est cuiuslibet ecclesiastice perfectionis, sed quia singuli ordines segregatim secundum proprios gradus vel dignitates participant eucharistia, tanquam divinissima et dignissima inter omnes conmuniones, quibus nunc participamus ad nostre deificationis sursumactionem et perfectionem.
         </p>
-        <p xml:id="pdeh-c6-d1e148">
-          Sed dices quod celestibus Ierarchiis deficiunt omnino ordines qui purgantur. Non est enim
-          fas neque verum dicere quod est quidem celestis ornatus inmundus. Ego autem quod
-          inmaculati quidem perfecte sunt, et castissimum supermundane habent, confitear omnino, ni
-          perfecte cadam a sanctissima mente. Si enim aliquis ipsorum a malitia captus est, a
-          celesti quidem et munda divinarum mentium armonia cecidisset et ad obscurum multitudinum
-          vectus esset casum. Sed est dicere sancte in celesti Ierarchia quod mundatio est
-          substantiis subiectis a Deo tunc usque ignotorum data cognitio ad perfectiorem ipsas agens
-          scientiam thearchicarum cognitionum et ab ignorantia quorum nundum scientiam habuerant,
-          mundans sursumactas ad superiores et clariores splendores Dei inspectionum per propriores
-          et diviniores substantias. Ita et qui illuminantur, ordines sunt, et qui perficiuntur et
-          mundativi et illuminativi et perfectivi, secundum celestem Ierarchiam, sicut suppremis et
-          divinioribus substantits, subiectos et celestes ornatus ab universa quidem ignorantia
-          mundantibus in ordinibus et proportionibus celestium Ierarchiarum. Implentibus autem ipsas
-          divinissimis illuminationibus, et perficientibus in sanctissima thearchicorum intellectuum
-          scientia. Etenim a nobis iam dictum est, et in eloquiis divinitus enuntiatum est non
-          eosdem esse omnes celestes ornatus in omnibus sanctis illuminationum quibus Deus
-          inspicitur scientiis. Sed a Deo quidem inmediate primos, per illos autem rursus a Deo
-          subiectos iuxta proportionem suam illuminari clarissimis thearchici radii splendoribus.
+
+        <!-- dionysius text: Igitur collectum est a nobis, quod sancte quidem perfectiones sunt mundatio et illuminatio et perfectio. Ministri autem, mundativus ordo; sacerdotes vero, illuminativus; perfectivus autem, deiformes ierarche. Ordo autem qui mundatur, est qui non est particeps sancte inspectionis et conmunionis sicut qui adhuc mundatur. Contemplativus autem ordo est sanctus populus, perfectivus autem ordo est singularium monachorum. Ita enim nostra ierarchia a Deo traditis ordinibus sancte disposita sanctis et celestibus ierarchiis conformis est ad Dei inmitationem et deiformes ipsorum, ut in hominibus, salvans caracteres. -->
+
+        <p xml:id="pheh-c6-d1e136">Igitur collectum, etc. usque ad illud: Sed dices, etc. talis est sensus: Recapitulando conmemoramus quod tres sunt perfectiones, videlicet mundatio, illuminatio et perfectio. Item tres sunt ordines perficientium, scilicet mundativus, ut dyaconorum; illuminativus, ut sacerdotum; et perfectivus, ut episcoporum. Item tres ordines sunt eorum qui perficiuntur: unus eorum qui excluduntur; medius populi fidelis, qui ad sacramentorum contemplationem et conmunionem admittitur, qui est contamplativus. Tertius monachorum singularium qui est perfectus. Et ita nostra Ierarchia per ordines divinitus disposita Ierarchie angelice conformatur ad Dei inmitationem et deiformes Ierarchie angelice distinctiones, ut mortalibus congruit, continet.
         </p>
+
+        <!-- dionysius text: Sed dices quod celestibus Ierarchiis deficiunt omnino ordines qui purgantur. Non est enim fas neque verum dicere quod est quidem celestis ornatus inmundus. Ego autem quod inmaculati quidem perfecte sunt, et castissimum supermundane habent, confitear omnino, ni perfecte cadam a sanctissima mente. Si enim aliquis ipsorum a malitia captus est, a celesti quidem et munda divinarum mentium armonia cecidisset et ad obscurum multitudinum vectus esset casum. Sed est dicere sancte in celesti Ierarchia quod mundatio est substantiis subiectis a Deo tunc usque ignotorum data cognitio ad perfectiorem ipsas agens scientiam thearchicarum cognitionum et ab ignorantia quorum nundum scientiam habuerant, mundans sursumactas ad superiores et clariores splendores Dei inspectionum per propriores et diviniores substantias. Ita et qui illuminantur, ordines sunt, et qui perficiuntur et mundativi et illuminativi et perfectivi, secundum celestem Ierarchiam, sicut suppremis et divinioribus substantits, subiectos et celestes ornatus ab universa quidem ignorantia mundantibus in ordinibus et proportionibus celestium Ierarchiarum. Implentibus autem ipsas divinissimis illuminationibus, et perficientibus in sanctissima thearchicorum intellectuum scientia. Etenim a nobis iam dictum est, et in eloquiis divinitus enuntiatum est non eosdem esse omnes celestes ornatus in omnibus sanctis illuminationum quibus Deus inspicitur scientiis. Sed a Deo quidem inmediate primos, per illos autem rursus a Deo subiectos iuxta proportionem suam illuminari clarissimis thearchici radii splendoribus.
+ -->
+
+        <p xml:id="pheh-c6-d1e141">Sed dices, etc. usque in finem capituli talis est sensus: Obici potest quod in Ierarchia angelica non sit aliquis ordo qui purgetur, ut in hominibus, eo quod nullus ibi sit inmundus, quod nefas esset dicere. Ad quod respondendum quod veri angelici ordines omnes sunt inmaculati et supermundane casti. Si quis enim malitie maculam incurreret, eo ipso ab armonia celestium animorum caderet in tenebras demonum infernales. Sed cum attribuitur purgatio passio celestibus animis, intelligendum est quod eis a suis superioribus detur divine cognitionis augmentum per quod receditur ab ignorantia eorum quorum nundum scientiam attigerunt, ad contemplationem vel inspectionem divinorum splendorum, facti puriores et capaciores quam prius fuerant. Ita etiam in celesti Ierarchia, sicut sunt, qui, ut dictum est, purgantur, illuminantur et perficiuntur, ita qui mundant, illuminant et perficiunt. Superiores vero et diviniores substantie subiectos sibi ordines ab omni ignorantia, idest a quadam minoritate scientie mundant secundum Ierarchiarum celestium dispositionem. Et implent eas divinis illuminationibus et perficiunt eas sanctissima scientia divinorum intellectuum. Diximus igitur quod et scriptura testatur, videlicet non esse equales omnes celestes ordines in omnibus illuminativis scientiis, quibus Deus inspicitur, set primos a Deo inmediate illuminari et per illos sibi subiectos divinis splendoribus secundum singulorum proportionem.</p>
       </div>
     </body>
   </text>
